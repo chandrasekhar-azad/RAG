@@ -1,0 +1,72 @@
+# ==============================================================================
+# RAG Project Configuration (config.yaml)
+# Central configuration for models, chunking, vector database, retrieval & logs
+# ==============================================================================
+
+project:
+  name: "AskMyVideo"
+  engine_version: "2026.11-gemini-fast"
+
+llm:
+  provider: "gemini"
+  default_model: "gemini-flash-lite-latest"
+  temperature: 0.2
+  known_working_models:
+    - "gemini-flash-lite-latest"
+    - "gemini-3.5-flash-lite"
+    - "gemini-3.1-flash-lite"
+    - "gemini-flash-latest"
+    - "gemini-3.8-flash"
+  model_aliases:
+    gemini-flash: "gemini-flash-lite-latest"
+    gemini-flash-lite: "gemini-flash-lite-latest"
+    gemini-2.5-flash: "gemini-flash-lite-latest"
+    gemini-2.0-flash: "gemini-flash-lite-latest"
+    gemini-1.5-flash: "gemini-flash-lite-latest"
+    gemini-1.5-pro: "gemini-flash-lite-latest"
+    gemini-2.5-pro: "gemini-flash-lite-latest"
+    gemini-pro-latest: "gemini-flash-lite-latest"
+    gemini-pro: "gemini-flash-lite-latest"
+
+embeddings:
+  model_name: "all-MiniLM-L6-v2"
+  dimension: 384
+  batch_size: 32
+  max_query_cache_size: 256
+
+chunking:
+  chunk_size: 180
+  chunk_overlap: 40
+
+vectordb:
+  provider: "faiss"
+  metric: "cosine"
+  normalize_l2: true
+
+retrieval:
+  top_k: 4
+  uniform_sample_size: 24
+
+ingestion:
+  preferred_language: "en"
+  allow_whisper_fallback: true
+  whisper_model_size: "tiny"
+
+logging:
+  log_file: "logs/app.log"
+  level: "INFO"
+
+sample_videos:
+  - title: "What is a Neural Network?"
+    author: "3Blue1Brown"
+    tag: "Deep Learning"
+    url: "https://www.youtube.com/watch?v=aircAruvnKk"
+  - title: "State of GPT & LLMs"
+    author: "Andrej Karpathy"
+    tag: "LLM Architecture"
+    url: "https://www.youtube.com/watch?v=bZQun8Y4L2A"
+  - title: "How Do Computers Work?"
+    author: "Veritasium"
+    tag: "Computer Science"
+    url: "https://www.youtube.com/watch?v=Q74Vd115s0s"
+

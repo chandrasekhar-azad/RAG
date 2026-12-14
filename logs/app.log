@@ -1,0 +1,176 @@
+2026-11-09 12:15:22 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-11-09 12:15:24 | INFO     | rag_app | Extracted 286 caption segments for video aircAruvnKk.
+2026-11-09 12:15:24 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-11-09 12:16:23 | INFO     | rag_app | Loaded transcript for video aircAruvnKk (en) from in-memory cache.
+2026-11-09 12:16:23 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-11-09 12:16:33 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-09 12:16:33 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-09 12:16:35 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-11-09 12:16:35 | INFO     | rag_app | Successfully indexed video aircAruvnKk (24 chunks).
+2026-11-09 12:16:35 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-11-09 12:17:07 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 12:17:50 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 12:18:23 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 12:19:00 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 14:23:17 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-11-09 14:23:18 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-11-09 14:23:23 | INFO     | rag_app | Extracted 286 caption segments for video aircAruvnKk.
+2026-11-09 14:23:23 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-11-09 14:25:16 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-09 14:25:17 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-11-09 14:25:26 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 14:26:15 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 14:26:49 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-09 14:48:37 | INFO     | rag_app | Fetching metadata and transcript for video_id=bZQun8Y4L2A (lang=en)
+2026-11-09 14:48:40 | INFO     | rag_app | Extracted 1133 caption segments for video bZQun8Y4L2A.
+2026-11-09 14:48:40 | INFO     | rag_app | Chunked 1133 entries into 55 chunks for video bZQun8Y4L2A.
+2026-11-09 14:49:27 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-09 14:49:30 | INFO     | rag_app | Indexed 55 chunks into vector store (FAISS=True).
+2026-11-09 14:49:30 | INFO     | rag_app | Successfully indexed video bZQun8Y4L2A (55 chunks).
+2026-11-09 14:50:01 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 13:54:24 | INFO     | rag_app | Fetching metadata and transcript for video_id=9vM4p9NN0Ts (lang=en)
+2026-11-10 13:54:29 | INFO     | rag_app | Extracted 2704 caption segments for video 9vM4p9NN0Ts.
+2026-11-10 13:54:29 | INFO     | rag_app | Chunked 2704 entries into 139 chunks for video 9vM4p9NN0Ts.
+2026-11-10 13:56:18 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-10 13:56:25 | INFO     | rag_app | Indexed 139 chunks into vector store (FAISS=True).
+2026-11-10 13:56:25 | INFO     | rag_app | Successfully indexed video 9vM4p9NN0Ts (139 chunks).
+2026-11-10 13:57:11 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 13:57:37 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 13:58:05 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:12:21 | INFO     | rag_app | Fetching metadata and transcript for video_id=HGk_ypEuS24 (lang=en)
+2026-11-10 14:12:25 | INFO     | rag_app | Extracted 889 caption segments for video HGk_ypEuS24.
+2026-11-10 14:12:25 | INFO     | rag_app | Chunked 889 entries into 50 chunks for video HGk_ypEuS24.
+2026-11-10 14:13:31 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-10 14:13:33 | INFO     | rag_app | Indexed 50 chunks into vector store (FAISS=True).
+2026-11-10 14:13:33 | INFO     | rag_app | Successfully indexed video HGk_ypEuS24 (50 chunks).
+2026-11-10 14:14:33 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:15:03 | INFO     | rag_app | Fetching metadata and transcript for video_id=T3q6QcCQZQg (lang=en)
+2026-11-10 14:15:06 | INFO     | rag_app | Extracted 1421 caption segments for video T3q6QcCQZQg.
+2026-11-10 14:15:06 | INFO     | rag_app | Chunked 1421 entries into 36 chunks for video T3q6QcCQZQg.
+2026-11-10 14:15:08 | INFO     | rag_app | Indexed 36 chunks into vector store (FAISS=True).
+2026-11-10 14:15:08 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (36 chunks).
+2026-11-10 14:15:27 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:16:26 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 14:16:26 | INFO     | rag_app | Chunked 1421 entries into 36 chunks for video T3q6QcCQZQg.
+2026-11-10 14:16:28 | INFO     | rag_app | Indexed 36 chunks into vector store (FAISS=True).
+2026-11-10 14:16:28 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (36 chunks).
+2026-11-10 14:16:45 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:17:36 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 14:17:36 | INFO     | rag_app | Chunked 1421 entries into 106 chunks for video T3q6QcCQZQg.
+2026-11-10 14:17:38 | INFO     | rag_app | Indexed 106 chunks into vector store (FAISS=True).
+2026-11-10 14:17:38 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (106 chunks).
+2026-11-10 14:18:08 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:18:53 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 14:18:53 | INFO     | rag_app | Chunked 1421 entries into 36 chunks for video T3q6QcCQZQg.
+2026-11-10 14:18:54 | INFO     | rag_app | Indexed 36 chunks into vector store (FAISS=True).
+2026-11-10 14:18:54 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (36 chunks).
+2026-11-10 14:19:11 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:19:32 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:19:49 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:28:42 | INFO     | rag_app | Fetching metadata and transcript for video_id=bzdQ4TAyy4E (lang=en)
+2026-11-10 14:28:44 | INFO     | rag_app | Extracted 429 caption segments for video bzdQ4TAyy4E.
+2026-11-10 14:28:44 | INFO     | rag_app | Chunked 429 entries into 20 chunks for video bzdQ4TAyy4E.
+2026-11-10 14:28:45 | INFO     | rag_app | Indexed 20 chunks into vector store (FAISS=True).
+2026-11-10 14:28:45 | INFO     | rag_app | Successfully indexed video bzdQ4TAyy4E (20 chunks).
+2026-11-10 14:29:11 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:29:32 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:30:11 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:30:28 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:40:33 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 14:40:33 | INFO     | rag_app | Chunked 1421 entries into 68 chunks for video T3q6QcCQZQg.
+2026-11-10 14:40:35 | INFO     | rag_app | Indexed 68 chunks into vector store (FAISS=True).
+2026-11-10 14:40:35 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (68 chunks).
+2026-11-10 14:41:05 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:42:31 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 14:48:02 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-11-10 18:46:06 | INFO     | rag_app | Fetching metadata and transcript for video_id=T3q6QcCQZQg (lang=en)
+2026-11-10 18:46:11 | INFO     | rag_app | Extracted 1421 caption segments for video T3q6QcCQZQg.
+2026-11-10 18:46:11 | INFO     | rag_app | Chunked 1421 entries into 68 chunks for video T3q6QcCQZQg.
+2026-11-10 18:47:35 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-11-10 18:47:39 | INFO     | rag_app | Indexed 68 chunks into vector store (FAISS=True).
+2026-11-10 18:47:39 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 18:47:39 | INFO     | rag_app | Chunked 1421 entries into 68 chunks for video T3q6QcCQZQg.
+2026-11-10 18:47:42 | INFO     | rag_app | Indexed 68 chunks into vector store (FAISS=True).
+2026-11-10 18:47:42 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (68 chunks).
+2026-11-10 18:47:52 | INFO     | rag_app | Fetching metadata and transcript for video_id=HGk_ypEuS24 (lang=en)
+2026-11-10 18:47:57 | INFO     | rag_app | Extracted 889 caption segments for video HGk_ypEuS24.
+2026-11-10 18:47:57 | INFO     | rag_app | Chunked 889 entries into 50 chunks for video HGk_ypEuS24.
+2026-11-10 18:48:00 | INFO     | rag_app | Indexed 50 chunks into vector store (FAISS=True).
+2026-11-10 18:48:00 | INFO     | rag_app | Successfully indexed video HGk_ypEuS24 (50 chunks).
+2026-11-10 18:51:24 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 18:51:24 | INFO     | rag_app | Chunked 1421 entries into 68 chunks for video T3q6QcCQZQg.
+2026-11-10 18:51:27 | INFO     | rag_app | Indexed 68 chunks into vector store (FAISS=True).
+2026-11-10 18:51:27 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (68 chunks).
+2026-11-10 18:52:20 | INFO     | rag_app | Loaded transcript for video T3q6QcCQZQg (en) from in-memory cache.
+2026-11-10 18:52:20 | INFO     | rag_app | Chunked 1421 entries into 68 chunks for video T3q6QcCQZQg.
+2026-11-10 18:52:23 | INFO     | rag_app | Indexed 68 chunks into vector store (FAISS=True).
+2026-11-10 18:52:23 | INFO     | rag_app | Successfully indexed video T3q6QcCQZQg (68 chunks).
+2026-12-03 15:17:15 | INFO     | rag_app | Chunked 30 entries into 8 chunks for video aircAruvnKk.
+2026-12-03 15:18:47 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-03 15:18:48 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-03 15:18:48 | INFO     | rag_app | Indexed 6 chunks into vector store (FAISS=True).
+2026-12-03 15:18:48 | INFO     | rag_app | Chunked 24 entries into 5 chunks for video aircAruvnKk.
+2026-12-03 15:18:50 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-03 15:20:34 | INFO     | rag_app | Fetching metadata and transcript for video_id=bZQun8Y4L2A (lang=en)
+2026-12-03 15:20:38 | INFO     | rag_app | Extracted 1133 caption segments for video bZQun8Y4L2A.
+2026-12-03 15:20:38 | INFO     | rag_app | Chunked 1133 entries into 55 chunks for video bZQun8Y4L2A.
+2026-12-03 15:21:29 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-03 15:21:31 | INFO     | rag_app | Indexed 55 chunks into vector store (FAISS=True).
+2026-12-03 15:21:31 | INFO     | rag_app | Successfully indexed video bZQun8Y4L2A (55 chunks).
+2026-12-03 15:22:05 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-12-03 15:22:19 | INFO     | rag_app | Fetching metadata and transcript for video_id=Q74Vd115s0s (lang=en)
+2026-12-03 15:22:20 | WARNING  | rag_app | No official captions for Q74Vd115s0s. Falling back to faster-whisper.
+2026-12-03 15:22:24 | ERROR    | rag_app | Indexing failed for https://www.youtube.com/watch?v=Q74Vd115s0s: [0;31mERROR:[0m [youtube] Q74Vd115s0s: This video is unavailable
+2026-12-03 15:36:54 | INFO     | rag_app | Chunked 30 entries into 8 chunks for video aircAruvnKk.
+2026-12-03 15:37:40 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-03 15:37:40 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-03 15:37:40 | INFO     | rag_app | Indexed 6 chunks into vector store (FAISS=True).
+2026-12-03 15:37:40 | INFO     | rag_app | Chunked 24 entries into 5 chunks for video aircAruvnKk.
+2026-12-03 15:37:42 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-03 15:46:38 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-12-03 15:46:41 | INFO     | rag_app | Extracted 286 caption segments for video aircAruvnKk.
+2026-12-03 15:46:41 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-12-03 15:47:26 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-03 15:47:27 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-12-03 15:47:27 | INFO     | rag_app | Successfully indexed video aircAruvnKk (24 chunks).
+2026-12-06 15:46:27 | INFO     | rag_app | Chunked 30 entries into 8 chunks for video aircAruvnKk.
+2026-12-06 15:47:41 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-06 15:47:42 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-06 15:47:42 | INFO     | rag_app | Indexed 6 chunks into vector store (FAISS=True).
+2026-12-06 15:47:42 | INFO     | rag_app | Chunked 24 entries into 5 chunks for video aircAruvnKk.
+2026-12-06 15:47:44 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-06 15:48:52 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-12-06 15:48:55 | INFO     | rag_app | Extracted 286 caption segments for video aircAruvnKk.
+2026-12-06 15:48:55 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-12-06 15:49:24 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-06 15:49:25 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-12-06 15:49:25 | INFO     | rag_app | Successfully indexed video aircAruvnKk (24 chunks).
+2026-12-06 15:50:09 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-12-06 15:54:18 | INFO     | rag_app | Chunked 30 entries into 8 chunks for video aircAruvnKk.
+2026-12-06 15:54:36 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-06 15:54:37 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-06 15:54:37 | INFO     | rag_app | Indexed 6 chunks into vector store (FAISS=True).
+2026-12-06 15:54:37 | INFO     | rag_app | Chunked 24 entries into 5 chunks for video aircAruvnKk.
+2026-12-06 15:54:38 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-06 15:55:36 | INFO     | rag_app | Fetching metadata and transcript for video_id=aircAruvnKk (lang=en)
+2026-12-06 15:55:38 | INFO     | rag_app | Extracted 286 caption segments for video aircAruvnKk.
+2026-12-06 15:55:38 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-12-06 15:56:01 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-06 15:56:02 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-12-06 15:56:02 | INFO     | rag_app | Successfully indexed video aircAruvnKk (24 chunks).
+2026-12-06 15:56:13 | INFO     | rag_app | Loaded transcript for video aircAruvnKk (en) from in-memory cache.
+2026-12-06 15:56:13 | INFO     | rag_app | Chunked 286 entries into 24 chunks for video aircAruvnKk.
+2026-12-06 15:56:14 | INFO     | rag_app | Indexed 24 chunks into vector store (FAISS=True).
+2026-12-06 15:56:14 | INFO     | rag_app | Successfully indexed video aircAruvnKk (24 chunks).
+2026-12-06 15:57:22 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-12-06 15:57:32 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-12-06 15:57:40 | INFO     | rag_app | Streamed answer successfully using model 'gemini-flash-lite-latest'.
+2026-12-06 15:57:54 | INFO     | rag_app | Streamed answer successfully using model 'gemini-3.5-flash-lite'.
+2026-12-06 15:58:10 | INFO     | rag_app | Streamed answer successfully using model 'gemini-3.5-flash-lite'.
+2026-12-11 20:11:31 | INFO     | rag_app | Chunked 30 entries into 6 chunks for video aircAruvnKk.
+2026-12-11 20:16:05 | INFO     | rag_app | Fetching metadata and transcript for video_id=bZQun8Y4L2A (lang=en)
+2026-12-11 20:16:07 | INFO     | rag_app | Extracted 1133 caption segments for video bZQun8Y4L2A.
+2026-12-11 20:16:07 | INFO     | rag_app | Chunked 1133 entries into 55 chunks for video bZQun8Y4L2A.
+2026-12-11 20:17:06 | INFO     | rag_app | Initialized SentenceTransformer 'all-MiniLM-L6-v2' on device 'cpu'.
+2026-12-11 20:17:09 | INFO     | rag_app | Indexed 55 chunks into vector store (FAISS=True).
+2026-12-11 20:17:09 | INFO     | rag_app | Successfully indexed video bZQun8Y4L2A (55 chunks).

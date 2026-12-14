@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+secrets.toml
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Streamlit Local Runtime
+.streamlit/secrets.toml
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+
+# Temporary media & downloads
+temp_audio/
+history/
+*.mp3
+*.mp4
+*.m4a
+*.wav

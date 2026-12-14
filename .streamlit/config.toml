@@ -1,0 +1,31 @@
+[server]
+fileWatcherType = "none"
+headless = true
+
+[theme]
+base = "dark"
+primaryColor = "#00a884"
+backgroundColor = "#090e14"
+secondaryBackgroundColor = "#111822"
+codeBackgroundColor = "#151e2b"
+textColor = "#f1f5f9"
+linkColor = "#38bdf8"
+borderColor = "#1e293b"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+linkUnderline = false
+chartCategoricalColors = ["#00a884", "#38bdf8", "#a78bfa", "#fbbf24", "#f472b6", "#34d399"]
+
+[theme.sidebar]
+backgroundColor = "#0d131b"
+secondaryBackgroundColor = "#151e2b"
+codeBackgroundColor = "#111822"
+textColor = "#e2e8f0"
+borderColor = "#1e293b"
+primaryColor = "#00a884"

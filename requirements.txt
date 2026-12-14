@@ -1,0 +1,15 @@
+streamlit>=1.35.0
+youtube-transcript-api>=0.6.2
+sentence-transformers>=2.6.0
+faiss-cpu>=1.8.0
+google-genai>=0.1.0
+google-generativeai>=0.8.0
+faster-whisper>=1.0.0
+yt-dlp>=2024.4.9
+imageio-ffmpeg>=0.5.1
+python-dotenv>=1.0.1
+pyyaml>=6.0.1
+numpy>=1.26.0
+pandas>=2.2.0
+requests>=2.31.0
+pytest>=8.0.0
